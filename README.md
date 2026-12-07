@@ -1,45 +1,20 @@
-# Premium 3D Creator Portfolio
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A high-performance personal portfolio built for **Ranjan Thakur** using modern web technologies.
+# Run and deploy your AI Studio app
 
-🔗 **Live Demo**: [https://agent-6a098651dd7746eceabf3195--ranjan-thakur.netlify.app/](https://agent-6a098651dd7746eceabf3195--ranjan-thakur.netlify.app/)
+This contains everything you need to run your app locally.
 
-## 🚀 Getting Started
+View your app in AI Studio: https://ai.studio/apps/7c903ebb-e9cc-4a6e-9600-60e563e6bb60
 
-Follow these steps to run the project locally:
+## Run Locally
 
-1.  **Install Dependencies** (if not already done):
-    ```bash
-    npm install
-    ```
+**Prerequisites:**  Node.js
 
-2.  **Start the Development Server**:
-    ```bash
-    npm run dev
-    ```
 
-3.  **View the Site**:
-    Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-## 🛠️ Stack
-
-- **Framework**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Icons**: [Lucide React](https://lucide.dev/) + Custom Brand SVGs
-
-## 📂 Project Structure
-
-- `src/components`: Individual UI sections (Hero, Projects, Navbar, etc.)
-- `src/utils`: Helper functions like `cn` for cleaner Tailwind classes.
-- `public/assets`: Static assets and images.
-- `old_portfolio/`: Backup of your original HTML/CSS/JS site.
-
-## 📦 Build for Production
-
-To create a production build:
-```bash
-npm run build
-```
-The output will be in the `dist/` directory.
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
