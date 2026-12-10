@@ -1597,7 +1597,7 @@ body.is-contact .contact-ticket {
     position: fixed;
     left: 3vw;
     width: 94vw;
-    top: calc(env(safe-area-inset-top, 0px) + 10px + 92 * var(--n));
+    top: calc(env(safe-area-inset-top, 0px) + 100px);
     height: auto;
     overflow: visible;
     pointer-events: none;
@@ -1606,7 +1606,7 @@ body.is-contact .contact-ticket {
   .m-script {
     position: fixed;
     right: 6vw;
-    top: calc(env(safe-area-inset-top, 0px) + 10px + 92 * var(--n) + 14vw);
+    top: calc(env(safe-area-inset-top, 0px) + 100px + 14vw);
     font-family: 'Caveat Brush', cursive;
     font-size: clamp(38px, 11.5vw, 78px);
     line-height: 1;
@@ -2158,19 +2158,19 @@ body.is-contact .contact-ticket {
   .m-wm {
     left: 5vw;
     width: 90vw;
-    top: calc(env(safe-area-inset-top, 0px) + 74px);
+    top: calc(env(safe-area-inset-top, 0px) + 110px);
   }
 
   .m-script {
     right: 7vw;
-    top: calc(env(safe-area-inset-top, 0px) + 74px + 12.5vw);
+    top: calc(env(safe-area-inset-top, 0px) + 110px + 12.5vw);
     font-size: clamp(50px, 8.8vw, 84px);
   }
 
   .m-badge {
-    --mbw: clamp(136px, 20vw, 190px);
-    right: 3.5vw;
-    top: calc(env(safe-area-inset-top, 0px) + 74px + 7.5vw);
+    --mbw: clamp(220px, 36vw, 280px);
+    right: -14vw;
+    top: calc(env(safe-area-inset-top, 0px) + 110px + 7.5vw);
     width: var(--mbw);
     height: calc(var(--mbw) * 1030 / 582);
   }
@@ -2335,9 +2335,9 @@ body.is-contact .contact-ticket {
     padding: 0 10px;
   }
 
-  .m-wm { top: calc(env(safe-area-inset-top, 0px) + 84px); }
-  .m-script { top: calc(env(safe-area-inset-top, 0px) + 84px + 14vw); }
-  .m-badge { top: calc(env(safe-area-inset-top, 0px) + 84px + 9vw); }
+  .m-wm { top: calc(env(safe-area-inset-top, 0px) + 120px); }
+  .m-script { top: calc(env(safe-area-inset-top, 0px) + 120px + 14vw); }
+  .m-badge { top: calc(env(safe-area-inset-top, 0px) + 120px + 9vw); }
 
   .ticket {
     top: calc(env(safe-area-inset-top, 0px) + 46px);
