@@ -628,7 +628,7 @@ body.busy .hint {
   right: calc(32 * var(--n));
   top: calc(98 * var(--n));
   width: calc(348 * var(--n));
-  height: calc(182 * var(--n));
+  height: calc(224 * var(--n));
   background: #fff;
   color: var(--ink);
   border-radius: calc(3 * var(--n));
@@ -674,6 +674,48 @@ body.busy .hint {
   letter-spacing: .02em;
   padding: calc(4 * var(--n)) 0 calc(3 * var(--n));
   border-bottom: 1.5px dotted #2a2a2a;
+}
+
+.case-links {
+  position: relative;
+  display: flex;
+  gap: calc(8 * var(--n));
+  margin-top: calc(12 * var(--n));
+  pointer-events: auto;
+}
+
+.case-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(32 * var(--n));
+  padding: 0 calc(10 * var(--n));
+  border: 1px solid var(--green-800);
+  border-radius: calc(2 * var(--n));
+  background: var(--green-800);
+  color: #fff;
+  font-size: calc(11 * var(--n));
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-decoration: none;
+  white-space: nowrap;
+  pointer-events: auto;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.case-link[hidden] {
+  display: none;
+}
+
+.case-link:hover {
+  background: var(--mint);
+  color: var(--ink);
+  transform: translateY(calc(-1 * var(--n)));
+}
+
+.case-link:focus-visible {
+  outline: 2px solid var(--green-800);
+  outline-offset: 3px;
 }
 
 /* Case Description */
@@ -1645,6 +1687,17 @@ body.is-contact .contact-ticket {
     padding: 3px 0 2px;
   }
 
+  .case-links {
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .case-link {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
   .desc {
     left: 0;
     right: 0;
@@ -2522,6 +2575,10 @@ body.is-contact .contact-ticket {
       <div></div>
       <div></div>
     </div>
+    <div class="case-links" id="caseLinks">
+      <a class="case-link" id="caseRepoLink" href="" target="_blank" rel="noopener noreferrer">GitHub repo</a>
+      <a class="case-link" id="caseLiveLink" href="" target="_blank" rel="noopener noreferrer" hidden>Live site</a>
+    </div>
   </div>
 
   <div class="desc" id="desc">
@@ -2732,21 +2789,25 @@ body.is-contact .contact-ticket {
       rows: ['GITHUB', 'AI / ML PLATFORM', '2026'],
       key: '// beyondwords',
       text: '— breaking communication barriers with real-time sign and speech translation.',
-      src: '/assets/beyond-words-project.mp4'
+      src: '/assets/beyond-words-project.mp4',
+      repo: 'https://github.com/avy2025/BeyondWords'
     },
     {
       title: 'ORION',
       rows: ['GITHUB', 'AI-NATIVE SAAS', '2026'],
       key: '// orion',
       text: '— AI-native SaaS platform that augments CRM, email, and calendar workflows with living company intelligence.',
-      src: '/assets/orion-project.mp4'
+      src: '/assets/orion-project.mp4',
+      repo: 'https://github.com/avy2025/Project-Orion'
     },
     {
       title: 'LINKEDIN NARUTO',
       rows: ['GITHUB', 'MOTION EDIT', '2026'],
       key: '// linkedin naruto',
       text: '— a cinematic Naruto-inspired motion edit created for LinkedIn.',
-      src: '/assets/linkedin-naruto.mp4'
+      src: '/assets/linkedin-naruto.mp4',
+      repo: 'https://github.com/avy2025/Naruto-Webcam',
+      liveSite: 'https://naruto-webcam.vercel.app'
     }
   ];
 
@@ -2796,6 +2857,8 @@ body.is-contact .contact-ticket {
   const ticket = document.getElementById('ticket');
   const ticketTitle = document.getElementById('ticketTitle');
   const ticketRows = document.getElementById('ticketRows');
+  const caseRepoLink = document.getElementById('caseRepoLink');
+  const caseLiveLink = document.getElementById('caseLiveLink');
   const desc = document.getElementById('desc');
   const descKey = document.getElementById('descKey');
   const descText = document.getElementById('descText');
@@ -3458,6 +3521,16 @@ body.is-contact .contact-ticket {
   function fillCase(i) {
     const c = CASES[i];
     ticketTitle.textContent = c.title;
+    caseRepoLink.href = c.repo;
+    caseRepoLink.setAttribute('aria-label', `View ${c.title} GitHub repository`);
+    caseLiveLink.hidden = !c.liveSite;
+    if (c.liveSite) {
+      caseLiveLink.href = c.liveSite;
+      caseLiveLink.setAttribute('aria-label', `Visit ${c.title} live website`);
+    } else {
+      caseLiveLink.removeAttribute('href');
+      caseLiveLink.removeAttribute('aria-label');
+    }
     const rowEls = ticketRows.children;
     for (let k = 0; k < 3; k++) {
       rowEls[k].textContent = c.rows[k];
