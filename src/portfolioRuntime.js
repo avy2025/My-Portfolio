@@ -33,10 +33,10 @@ export function initPortfolio() {
       repo: 'https://github.com/avy2025/Project-Orion'
     },
     {
-      title: 'LINKEDIN NARUTO',
+      title: 'NARUTO WEBCAM',
       rows: ['GITHUB', 'MOTION EDIT', '2026'],
-      key: '// linkedin naruto',
-      text: '— a cinematic Naruto-inspired motion edit created for LinkedIn.',
+      key: '// naruto webcam',
+      text: '— an interactive Naruto-themed webcam experience.',
       src: '/assets/linkedin-naruto.mp4',
       repo: 'https://github.com/avy2025/Naruto-Webcam',
       liveSite: 'https://naruto-webcam.vercel.app'
