@@ -1,12 +1,30 @@
 
+# Ranjan Thakur — Portfolio
+
+Interactive portfolio for Ranjan Thakur, an AI/ML engineer and software developer.
+
+## Live Project
+
+- [View the deployed portfolio](https://ranjanthakur-one-indol-90.vercel.app/)
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open the local URL shown by Vite.
+
+## Build
+
+Create a production build with:
+
+```bash
+npm run build
+```
