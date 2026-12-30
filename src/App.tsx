@@ -1,8 +1,11 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
+import {useEffect} from 'react';
+import {portfolioMarkup} from './portfolioMarkup';
+import {initPortfolio} from './portfolioRuntime';
 
 export default function App() {
-  return <div></div>;
+  useEffect(() => {
+    initPortfolio();
+  }, []);
+
+  return <div dangerouslySetInnerHTML={{__html: portfolioMarkup}} />;
 }
