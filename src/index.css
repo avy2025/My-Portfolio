@@ -525,6 +525,27 @@ body.is-case .screen-hit {
   box-shadow: 0 calc(1 * var(--n)) 0 rgba(0, 0, 0, .18);
 }
 
+.tag.t2,
+.tag.t3 {
+  font-weight: 750;
+  height: calc(41 * var(--n));
+  letter-spacing: .01em;
+  text-transform: none;
+}
+
+.tag.t2 {
+  background: var(--ink);
+  color: #fff;
+  border: calc(1.5 * var(--n)) solid #fff;
+  box-shadow: 0 calc(3 * var(--n)) 0 rgba(0, 0, 0, .22), 0 calc(7 * var(--n)) calc(16 * var(--n)) rgba(0, 0, 0, .22);
+}
+
+.tag.t3 {
+  background: #fff;
+  color: var(--ink);
+  border: calc(1.5 * var(--n)) solid var(--ink);
+}
+
 .tag:focus-visible, .logo:focus-visible, .nav-case:focus-visible, .sound-btn:focus-visible, .crow-link:focus-visible, .copy-btn:focus-visible {
   outline: 2px solid #fff;
   outline-offset: 3px;
@@ -2480,6 +2501,11 @@ body.is-contact .contact-ticket {
 
 /* Mobile tap targets and compact-panel legibility */
 @media (max-width: 480px) {
+  .tag.t2,
+  .tag.t3 {
+    height: clamp(30px, 7.6vw, 36px);
+  }
+
   .tag::after {
     inset: -8px -4px;
   }

@@ -73,9 +73,9 @@ export const portfolioMarkup = `<div class="stage" id="stage">
 
 <div class="ui">
   <nav class="tag-nav" aria-label="Main navigation">
-    <button class="tag t1 pre" id="btnStudio" type="button">my studio</button>
-    <button class="tag t2 pre" id="btnPortfolio" type="button">projects</button>
-    <a class="tag t3 pre" id="btnDiscuss" href="#discuss">discuss a project</a>
+    <button class="tag t1 pre" id="btnStudio" type="button">My Studio</button>
+    <button class="tag t2 pre" id="btnPortfolio" type="button" aria-label="View Projects">View Projects</button>
+    <a class="tag t3 pre" id="btnDiscuss" href="#discuss" aria-label="Contact Me">Contact Me</a>
   </nav>
 
   <button class="logo" id="btnLogo" type="button">RANJAN THAKUR</button>
