@@ -157,6 +157,7 @@ export const portfolioMarkup = `<div class="stage" id="stage">
       <span class="hole h3"></span>
       <span class="hole h4"></span>
       <h2>AI INTERN</h2>
+      <p class="exp-about">AI/ML engineer and software developer building practical, human-centered applications across machine learning, web platforms, and creative technology.</p>
       <div class="rows">
         <div class="erow"><span>COMPANY</span><b>SDNTECH SOLUTIONS LLP</b></div>
         <div class="erow"><span>LOCATION</span><b>Noida, Uttar Pradesh</b></div>
@@ -171,6 +172,15 @@ export const portfolioMarkup = `<div class="stage" id="stage">
           <li>Supported approval workflows, duplicate supplier checks, alert handling, and supplier progression from registration to activation.</li>
         </ul>
       </div>
+      <div class="exp-skills">
+        <div class="skill-group"><span>AI / ML</span><b>Python · Machine Learning</b></div>
+        <div class="skill-group"><span>SOFTWARE</span><b>React · JavaScript · Web Technologies</b></div>
+        <div class="skill-group"><span>TOOLS</span><b>Git · GitHub · Vercel</b></div>
+      </div>
+      <div class="exp-achievements">
+        <div><strong>5 months</strong><span>AI internship experience</span></div>
+        <div><strong>3 projects</strong><span>Portfolio builds showcased</span></div>
+      </div>
     </div>
     <div class="exp-num" id="expNum">05 / 06</div>
   </div>
@@ -183,7 +193,7 @@ export const portfolioMarkup = `<div class="stage" id="stage">
   <div class="contact-lead" id="contactLead">
     <div class="k" id="contactLeadK">DIRECT LINE</div>
     <h3 id="contactLeadTitle">LET'S BUILD SOMETHING SMART</h3>
-    <p id="contactLeadText">Open to AI/ML engineering roles, product collaborations, and full-stack software challenges.</p>
+    <p id="contactLeadText">Available for AI/ML engineering roles, internships, product collaborations, and full-stack software challenges.</p>
     <div class="num" id="contactNum">06 / 06</div>
   </div>
 

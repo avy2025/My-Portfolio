@@ -1105,6 +1105,15 @@ body.is-exp .exp-ticket {
   letter-spacing: -.01em;
 }
 
+.exp-ticket .exp-about {
+  margin: calc(7 * var(--n)) 0 0;
+  max-width: 96%;
+  color: #39423e;
+  font-size: calc(11.5 * var(--n));
+  line-height: 1.38;
+  font-weight: 550;
+}
+
 .exp-ticket .rows {
   margin-top: calc(8 * var(--n));
 }
@@ -1177,6 +1186,67 @@ body.is-exp .exp-ticket {
   top: 0;
   font-weight: 700;
   color: var(--green-800);
+}
+
+.exp-ticket .exp-skills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(8 * var(--n));
+  margin-top: calc(10 * var(--n));
+  padding-top: calc(9 * var(--n));
+  border-top: 1.5px dotted #2a2a2a;
+}
+
+.exp-ticket .skill-group {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(3 * var(--n));
+}
+
+.exp-ticket .skill-group span {
+  font-size: calc(9 * var(--n));
+  font-weight: 750;
+  letter-spacing: .08em;
+  color: #4a524e;
+}
+
+.exp-ticket .skill-group b {
+  font-size: calc(10.5 * var(--n));
+  line-height: 1.25;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.exp-ticket .exp-achievements {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(10 * var(--n));
+  margin-top: calc(9 * var(--n));
+  padding: calc(8 * var(--n)) calc(10 * var(--n));
+  background: #edf4ef;
+  border-left: calc(3 * var(--n)) solid var(--green-800);
+}
+
+.exp-ticket .exp-achievements div {
+  display: flex;
+  flex-direction: column;
+  gap: calc(2 * var(--n));
+}
+
+.exp-ticket .exp-achievements strong {
+  font-family: 'Anton', sans-serif;
+  font-size: calc(17 * var(--n));
+  font-weight: 400;
+  line-height: 1;
+  color: var(--green-800);
+}
+
+.exp-ticket .exp-achievements span {
+  font-size: calc(9.5 * var(--n));
+  font-weight: 650;
+  line-height: 1.25;
+  color: #39423e;
 }
 
 .exp-num {
@@ -2344,6 +2414,11 @@ body.is-contact .contact-ticket {
   .exp-ticket .exp-proj-title { font-size: 13.5px; }
   .exp-ticket .exp-bullets { margin-top: 7px; gap: 4.5px; }
   .exp-ticket .exp-bullets li { font-size: 12px; line-height: 1.38; }
+  .exp-ticket .exp-about { font-size: 12px; }
+  .exp-ticket .skill-group span { font-size: 9.5px; }
+  .exp-ticket .skill-group b { font-size: 11px; }
+  .exp-ticket .exp-achievements strong { font-size: 18px; }
+  .exp-ticket .exp-achievements span { font-size: 10px; }
 
   .contact-ticket {
     padding: 18px 24px 16px 32px;
@@ -2414,6 +2489,14 @@ body.is-contact .contact-ticket {
   .exp-ticket .exp-proj-title { font-size: 10px; line-height: 1.2; }
   .exp-ticket .exp-bullets { margin-top: 3px; gap: 2px; }
   .exp-ticket .exp-bullets li { font-size: 9px; line-height: 1.22; }
+  .exp-ticket .exp-about { font-size: 9.5px; line-height: 1.28; }
+  .exp-ticket .exp-skills { grid-template-columns: 1fr; gap: 4px; margin-top: 6px; padding-top: 6px; }
+  .exp-ticket .skill-group { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 6px; }
+  .exp-ticket .skill-group span { font-size: 8px; }
+  .exp-ticket .skill-group b { font-size: 8.5px; text-align: right; }
+  .exp-ticket .exp-achievements { gap: 6px; margin-top: 6px; padding: 6px 8px; }
+  .exp-ticket .exp-achievements strong { font-size: 14px; }
+  .exp-ticket .exp-achievements span { font-size: 8px; }
 
   .crow-link { min-height: 34px; padding: 4px 4px; }
   .crow-lbl { font-size: 8.5px; }
