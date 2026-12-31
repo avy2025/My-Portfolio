@@ -112,6 +112,11 @@ export function initPortfolio() {
   const contactPanel = document.getElementById('contactPanel');
   const contactTicket = document.getElementById('contactTicket');
   const btnCopyEmail = document.getElementById('btnCopyEmail');
+  const contactForm = document.getElementById('contactForm');
+  const contactName = document.getElementById('contactName');
+  const contactEmail = document.getElementById('contactEmail');
+  const contactMessage = document.getElementById('contactMessage');
+  const contactFormStatus = document.getElementById('contactFormStatus');
   const btnPrev = document.getElementById('btnPrev');
   const btnPrevLabel = document.getElementById('btnPrevLabel');
   const btnNext = document.getElementById('btnNext');
@@ -2410,6 +2415,34 @@ export function initPortfolio() {
       ta.remove();
       doneCopy();
     }
+  });
+
+  contactForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = contactName.value.trim();
+    const email = contactEmail.value.trim();
+    const message = contactMessage.value.trim();
+
+    if (name.length < 2) {
+      contactName.focus();
+      contactFormStatus.textContent = 'Please enter your name.';
+      return;
+    }
+    if (!contactEmail.checkValidity()) {
+      contactEmail.focus();
+      contactFormStatus.textContent = 'Please enter a valid email address.';
+      return;
+    }
+    if (message.length < 10) {
+      contactMessage.focus();
+      contactFormStatus.textContent = 'Please write a message of at least 10 characters.';
+      return;
+    }
+
+    const subject = `Portfolio enquiry from ${name}`;
+    const body = `Hi Ranjan,\n\n${message}\n\nFrom: ${name}\nEmail: ${email}`;
+    contactFormStatus.textContent = 'Opening your email app…';
+    window.location.href = `mailto:ranjanthakurggn@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 
   // Click bindings

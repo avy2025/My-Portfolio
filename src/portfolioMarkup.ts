@@ -273,6 +273,27 @@ export const portfolioMarkup = `<div class="stage" id="stage">
           <button class="copy-btn" id="btnCopyEmail" type="button" aria-label="Copy email address ranjanthakurggn@gmail.com">copy</button>
         </div>
       </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="contact-form-title">SEND A MESSAGE</div>
+        <div class="contact-form-row">
+          <label>
+            <span>NAME</span>
+            <input id="contactName" name="name" type="text" autocomplete="name" minlength="2" maxlength="80" required>
+          </label>
+          <label>
+            <span>EMAIL</span>
+            <input id="contactEmail" name="email" type="email" autocomplete="email" maxlength="120" required>
+          </label>
+        </div>
+        <label>
+          <span>MESSAGE</span>
+          <textarea id="contactMessage" name="message" rows="3" minlength="10" maxlength="1000" required></textarea>
+        </label>
+        <div class="contact-form-footer">
+          <p id="contactFormStatus" aria-live="polite">Opens your email app with a prefilled message.</p>
+          <button class="contact-submit" type="submit">Send Email</button>
+        </div>
+      </form>
     </div>
   </div>
 

@@ -1425,6 +1425,110 @@ body.is-contact .contact-ticket {
   background: rgba(17, 64, 44, .12);
 }
 
+.contact-form {
+  margin-top: calc(12 * var(--n));
+  padding-top: calc(10 * var(--n));
+  border-top: 1.5px dotted #2a2a2a;
+}
+
+.contact-form-title {
+  margin-bottom: calc(7 * var(--n));
+  font-size: calc(10 * var(--n));
+  font-weight: 750;
+  letter-spacing: .1em;
+  color: #4a524e;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(8 * var(--n));
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: calc(3 * var(--n));
+  min-width: 0;
+  margin-bottom: calc(7 * var(--n));
+}
+
+.contact-form label span {
+  font-size: calc(9 * var(--n));
+  font-weight: 750;
+  letter-spacing: .08em;
+  color: #4a524e;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1.5px solid #b8c2bc;
+  border-radius: calc(2 * var(--n));
+  background: #f8faf9;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: calc(11 * var(--n));
+  line-height: 1.35;
+  padding: calc(7 * var(--n)) calc(8 * var(--n));
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--green-800);
+  box-shadow: 0 0 0 calc(2 * var(--n)) rgba(17, 64, 44, .12);
+}
+
+.contact-form input:invalid:not(:placeholder-shown),
+.contact-form textarea:invalid:not(:placeholder-shown) {
+  border-color: #9b2c2c;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: calc(54 * var(--n));
+  max-height: calc(110 * var(--n));
+}
+
+.contact-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10 * var(--n));
+}
+
+.contact-form-footer p {
+  margin: 0;
+  max-width: calc(220 * var(--n));
+  color: #4a524e;
+  font-size: calc(9.5 * var(--n));
+  line-height: 1.35;
+}
+
+.contact-submit {
+  flex-shrink: 0;
+  min-height: 44px;
+  border: 0;
+  border-radius: calc(2 * var(--n));
+  background: var(--green-800);
+  color: #fff;
+  padding: 0 calc(14 * var(--n));
+  font-family: inherit;
+  font-size: calc(11 * var(--n));
+  font-weight: 750;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.contact-submit:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
 .crow-left {
   display: inline-flex;
   align-items: center;
@@ -2431,6 +2535,8 @@ body.is-contact .contact-ticket {
   .crow-lbl { font-size: 11px; }
   .crow-val { font-size: 12.5px; }
   .copy-btn { height: 28px; padding: 0 11px; font-size: 10px; }
+  .contact-form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-form-footer { align-items: flex-end; }
 
   .contact-lead {
     top: calc(env(safe-area-inset-top, 0px) + 64px + 13.5vw + var(--ch, 260px) + 14px);
@@ -2502,6 +2608,11 @@ body.is-contact .contact-ticket {
   .crow-lbl { font-size: 8.5px; }
   .crow-val { font-size: 9.2px; }
   .copy-btn { height: 22px; padding: 0 7px; font-size: 8px; }
+  .contact-form { margin-top: 8px; padding-top: 8px; }
+  .contact-form-title { font-size: 9px; }
+  .contact-form input, .contact-form textarea { font-size: 10px; }
+  .contact-form-footer p { font-size: 8.5px; }
+  .contact-submit { min-height: 44px; font-size: 10px; padding: 0 10px; }
   .contact-lead { top: calc(env(safe-area-inset-top, 0px) + 44px + 12vw + var(--ch, 195px) + 6px); }
   .contact-lead h3 { font-size: 16.5px; }
   .contact-lead p { font-size: 10px; line-height: 1.25; }
