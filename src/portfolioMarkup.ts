@@ -36,13 +36,13 @@ export const portfolioMarkup = `<div class="stage" id="stage">
 
     <img class="caseplate" id="caseplate" alt="Silver laptop square to camera" referrerpolicy="no-referrer" />
 
-    <img class="eduplate" id="eduplate" alt="Focused green studio desk setup with silver laptop" referrerpolicy="no-referrer" />
+    <img class="eduplate" id="eduplate" alt="Focused green studio desk setup with silver laptop" loading="lazy" referrerpolicy="no-referrer" />
 
-    <img class="expplate" id="expplate" alt="Modern green studio workspace with Ranjan working on laptop on the left" referrerpolicy="no-referrer" />
+    <img class="expplate" id="expplate" alt="Modern green studio workspace with Ranjan working on laptop on the left" loading="lazy" referrerpolicy="no-referrer" />
 
     <video class="contact-trans" id="contactTrans" muted playsinline preload="auto" aria-hidden="true"></video>
 
-    <img class="contactplate" id="contactplate" alt="Ranjan Thakur sitting confidently at studio desk facing camera" referrerpolicy="no-referrer" />
+    <img class="contactplate" id="contactplate" alt="Ranjan Thakur sitting confidently at studio desk facing camera" loading="lazy" referrerpolicy="no-referrer" />
 
     <canvas class="contactcut" id="contactcut" width="1440" height="810" aria-hidden="true"></canvas>
 

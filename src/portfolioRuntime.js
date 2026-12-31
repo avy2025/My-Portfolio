@@ -6,14 +6,14 @@ export function initPortfolio() {
   const plateURL     = HX(CF + 'hf_20261111_001031_a09dc558-2c69-4e05-83a4-5f01ebdd1363.png');
   const casePlateURL = HX(CF + 'hf_20261111_001031_4a7c3fd9-2168-4219-9736-096a17bbb0e2.png');
   const origCutURL   = HX(CF + 'hf_20261111_001143_ec356b1a-50a2-4b50-82fc-e346c914a406.png');
-  const cutURL       = '/assets/aistudio/Avatar_without_bg_52dde089.png';
-  const passportURL  = '/assets/aistudio/Passport__Size_Portfolio_2537cfae.png';
+  const cutURL       = '/assets/aistudio/Avatar_without_bg_52dde089.webp';
+  const passportURL  = '/assets/aistudio/Passport__Size_Portfolio_2537cfae.webp';
   const badgeURL     = 'https://images.higgs.ai/?default=1&output=webp&url=' + encodeURIComponent(CF + 'hf_20261111_001143_65c037e6-0768-4b12-9f17-17be132ce16b.png') + '&w=1200&q=85';
   const transURL         = '/assets/laptop-dive-trimmed.mp4';
-  const eduPlateURL      = '/assets/aistudio/Focused_Desk_Setup_in_Green_Studio_88d8e542.png';
-  const expPlateURL      = '/assets/aistudio/Modern_Workspace_with_Green_Negative_Space_256e2d9a.png';
+  const eduPlateURL      = '/assets/aistudio/Focused_Desk_Setup_in_Green_Studio_88d8e542.webp';
+  const expPlateURL      = '/assets/aistudio/Modern_Workspace_with_Green_Negative_Space_256e2d9a.webp';
   const contactTransURL  = '/assets/aistudio/kling_20261206_VIDEO_USE_BOTH_I_5842_0_a8829e42.mp4';
-  const contactPlateURL  = '/assets/aistudio/Confident_Contact_Desk_Portrait_4700ddf3.png';
+  const contactPlateURL  = '/assets/aistudio/Confident_Contact_Desk_Portrait_4700ddf3.webp';
 
   const CASES = [
     {
@@ -22,6 +22,7 @@ export function initPortfolio() {
       key: '// beyondwords',
       text: '— breaking communication barriers with real-time sign and speech translation.',
       src: '/assets/beyond-words-project.mp4',
+      poster: '/assets/posters/beyond-words-project.jpg',
       repo: 'https://github.com/avy2025/BeyondWords'
     },
     {
@@ -30,6 +31,7 @@ export function initPortfolio() {
       key: '// orion',
       text: '— AI-native SaaS platform that augments CRM, email, and calendar workflows with living company intelligence.',
       src: '/assets/orion-project.mp4',
+      poster: '/assets/posters/orion-project.jpg',
       repo: 'https://github.com/avy2025/Project-Orion'
     },
     {
@@ -38,6 +40,7 @@ export function initPortfolio() {
       key: '// naruto webcam',
       text: '— an interactive Naruto-themed webcam experience.',
       src: '/assets/linkedin-naruto.mp4',
+      poster: '/assets/posters/linkedin-naruto.jpg',
       repo: 'https://github.com/avy2025/Naruto-Webcam',
       liveSite: 'https://naruto-webcam.vercel.app'
     }
@@ -357,6 +360,7 @@ export function initPortfolio() {
     if (!c.src) return null;
     const v = document.createElement('video');
     v.src = c.src;
+    v.poster = c.poster || '';
     v.playsInline = true;
     v.loop = true;
     v.preload = i === 0 ? 'auto' : 'metadata';
